@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lightoo00.github.io/lightoo-site/sitemap.xml
